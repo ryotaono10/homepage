@@ -198,8 +198,15 @@ html[lang="ja"] .eyebrow {
   letter-spacing: 0.035em;
 }
 
+.hero-field {
+  margin: 1rem 0 0;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
 .hero-role {
-  margin: 24px 0 0;
+  margin: 0.55rem 0 0;
   color: var(--accent);
   font-size: 1rem;
   font-weight: 760;
